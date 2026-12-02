@@ -3,7 +3,17 @@
    Plain CSS, no build step. Warm red + cream + aqua + golden light.
    ============================================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap');
+/* Self-hosted latin subsets from Google Fonts (OFL). Fredoka and Nunito are variable
+   fonts, one file covers every weight. Fredoka + Nunito are preloaded in each page <head>
+   so they normally arrive before first paint; swap stays as a fallback for slow links. */
+@font-face { font-family: 'Fredoka'; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url('../fonts/fredoka.woff2') format('woff2'); }
+@font-face { font-family: 'Nunito'; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url('../fonts/nunito.woff2') format('woff2'); }
+@font-face { font-family: 'Silkscreen'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url('../fonts/silkscreen-400.woff2') format('woff2'); }
+@font-face { font-family: 'Silkscreen'; font-style: normal; font-weight: 700; font-display: swap;
+  src: url('../fonts/silkscreen-700.woff2') format('woff2'); }
 
 :root {
   --red:      #d83a2f;

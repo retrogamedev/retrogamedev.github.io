@@ -20,7 +20,8 @@
     <div class="wrap">
       <nav class="nav">
         <a href="./" class="active">Home</a>
-        <a href="#products">Products</a>
+        <a href="#books">Books</a>
+        <a href="#games">Games</a>
         <a href="downloads/">Downloads</a>
       </nav>
     </div>
@@ -36,7 +37,7 @@
         <h1>Bring your retro game ideas to life</h1>
         <p class="tagline">Learn step-by-step how to create your own games for the classics you
           grew up with. Perfect for beginners and enthusiasts alike.</p>
-        <a class="btn" href="#products">See the Books &amp; App</a>
+        <a class="btn" href="#books">See the Books &amp; Games</a>
         <a class="btn ghost" href="downloads/">Book Downloads</a>
       </div>
     </section>
@@ -53,21 +54,20 @@
       </div>
     </section>
 
-    <!-- PRODUCTS -->
-    <section id="products" style="padding-top:42px;">
+    <!-- BOOKS -->
+    <section id="books" style="padding-top:42px;">
       <div class="wrap">
-        <h2 class="center">Products</h2>
-        <p class="center dim" style="margin-bottom:36px;">Everything from learning the hardware to playing the games:
-          three books, a VR app and an arcade add-on.</p>
+        <h2 class="center">Books</h2>
+        <p class="center dim" style="margin-bottom:36px;">Step-by-step guides to making your own games for the classic hardware.</p>
 
-        <div class="grid grid-auto">
+        <div class="grid grid-books">
 
           <!-- Book 1 -->
           <div class="panel card">
-            <span class="tag">BOOK · C64</span>
+            <span class="tag">C64</span>
             <div class="cover c64"><img src="assets/img/cover-c64.png" alt="RetroGameDev C64 Edition cover"></div>
             <h3>RetroGameDev C64 Edition</h3>
-            <p>Build a complete game for the Commodore 64, from sprites and scrolling to sound.</p>
+            <p>Build two mini games for the Commodore 64, with ready-made 6502 macros to start you off.</p>
             <div class="actions">
               <a class="btn" href="https://mybook.to/retrogamedev-c64" target="_blank" rel="noopener">Buy on Amazon</a>
             </div>
@@ -75,10 +75,10 @@
 
           <!-- Book 2 -->
           <div class="panel card">
-            <span class="tag">BOOK · C64</span>
+            <span class="tag">C64</span>
             <div class="cover c64b"><img src="assets/img/cover-c64-v2.png" alt="RetroGameDev C64 Edition Volume 2 cover"></div>
             <h3>RetroGameDev C64 Edition Vol 2</h3>
-            <p>Go deeper on the C64: advanced techniques for pushing the hardware further.</p>
+            <p>Go deeper on the C64: advanced 6502 techniques, put to work in a new mini game.</p>
             <div class="actions">
               <a class="btn" href="https://mybook.to/retrogamedev-c64-v2" target="_blank" rel="noopener">Buy on Amazon</a>
             </div>
@@ -86,18 +86,41 @@
 
           <!-- Book 3 -->
           <div class="panel card">
-            <span class="tag">BOOK · NES</span>
+            <span class="tag">NES</span>
             <div class="cover nes"><img src="assets/img/cover-nes.png" alt="RetroGameDev NES Edition cover"></div>
             <h3>RetroGameDev NES Edition</h3>
-            <p>Make a game for the Nintendo Entertainment System, 6502 assembly and all.</p>
+            <p>Take your 6502 skills to the Nintendo Entertainment System and make a mini game.</p>
             <div class="actions">
               <a class="btn" href="https://mybook.to/retrogamedev-nes" target="_blank" rel="noopener">Buy on Amazon</a>
             </div>
           </div>
 
+          <!-- Book 4 -->
+          <div class="panel card">
+            <span class="tag">GBA</span>
+            <div class="cover gba"><img src="assets/img/cover-gba.png" alt="RetroGameDev GBA Edition cover"></div>
+            <h3>RetroGameDev GBA Edition</h3>
+            <p>Step up to the C language and create two mini games for the Game Boy Advance.</p>
+            <div class="actions">
+              <span class="btn soon" aria-disabled="true">Coming Soon</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- GAMES -->
+    <section id="games" style="padding-top:0;">
+      <div class="wrap">
+        <h2 class="center">Games</h2>
+        <p class="center dim" style="margin-bottom:36px;">Learn retro hardware, create games and play ROMs, hands-on in VR.</p>
+
+        <div class="grid grid-games">
+
           <!-- VR App -->
           <div class="panel card">
-            <span class="tag">APP · META QUEST</span>
+            <span class="tag">QUEST 3</span>
             <div class="cover vr"><img src="assets/img/cover-vr.webp" alt="RetroGameDev VR app"></div>
             <h3>RetroGameDev VR</h3>
             <p>Learn retro hardware, create games, and play ROMs, hands-on in VR on Meta Quest.</p>
@@ -108,7 +131,7 @@
 
           <!-- VR Arcade DLC -->
           <div class="panel card">
-            <span class="tag">APP · META QUEST</span>
+            <span class="tag">QUEST 3</span>
             <div class="cover arcade"><img src="assets/img/rgdvr-arcade.webp" alt="RetroGameDev VR Arcade DLC"></div>
             <h3>RetroGameDev VR Arcade DLC</h3>
             <p>A full 80s/90s arcade, filled with your own ROMs. Requires RetroGameDev VR.</p>

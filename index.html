@@ -3,12 +3,92 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RetroGameDev: Bring Your Retro Game Ideas to Life</title>
-  <meta name="description" content="Learn step-by-step how to create your own games for the classics you grew up with. Perfect for beginners and enthusiasts alike.">
-  <meta property="og:title" content="RetroGameDev">
-  <meta property="og:description" content="Learn step-by-step how to create your own games for the classics you grew up with. Perfect for beginners and enthusiasts alike.">
+  <title>RetroGameDev: C64, NES and GBA Game Programming Books</title>
+  <meta name="description" content="Step-by-step books on making your own games for the Commodore 64, NES and Game Boy Advance in 6502 assembly and C, plus RetroGameDev VR for Meta Quest.">
+  <link rel="canonical" href="https://retrogamedev.com/">
+  <meta property="og:site_name" content="RetroGameDev">
+  <meta property="og:title" content="RetroGameDev: C64, NES and GBA Game Programming Books">
+  <meta property="og:description" content="Step-by-step books on making your own games for the Commodore 64, NES and Game Boy Advance in 6502 assembly and C, plus RetroGameDev VR for Meta Quest.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://retrogamedev.com">
+  <meta property="og:url" content="https://retrogamedev.com/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://retrogamedev.com/#org",
+        "name": "RetroGameDev",
+        "url": "https://retrogamedev.com/",
+        "logo": "https://retrogamedev.com/apple-touch-icon.png",
+        "founder": { "@id": "https://retrogamedev.com/#author" },
+        "sameAs": ["https://github.com/retrogamedev"]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://retrogamedev.com/#author",
+        "name": "Derek Morris",
+        "url": "https://retrogamedev.com/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://retrogamedev.com/#site",
+        "name": "RetroGameDev",
+        "url": "https://retrogamedev.com/",
+        "publisher": { "@id": "https://retrogamedev.com/#org" }
+      },
+      {
+        "@type": "Book",
+        "name": "RetroGameDev C64 Edition",
+        "author": { "@id": "https://retrogamedev.com/#author" },
+        "about": "Game programming for the Commodore 64 in 6502 assembly",
+        "image": "https://retrogamedev.com/assets/img/cover-c64.png",
+        "url": "https://mybook.to/retrogamedev-c64"
+      },
+      {
+        "@type": "Book",
+        "name": "RetroGameDev C64 Edition Volume 2",
+        "author": { "@id": "https://retrogamedev.com/#author" },
+        "about": "Advanced Commodore 64 game programming in 6502 assembly",
+        "image": "https://retrogamedev.com/assets/img/cover-c64-v2.png",
+        "url": "https://mybook.to/retrogamedev-c64-v2"
+      },
+      {
+        "@type": "Book",
+        "name": "RetroGameDev NES Edition",
+        "author": { "@id": "https://retrogamedev.com/#author" },
+        "about": "Game programming for the Nintendo Entertainment System in 6502 assembly",
+        "image": "https://retrogamedev.com/assets/img/cover-nes.png",
+        "url": "https://mybook.to/retrogamedev-nes"
+      },
+      {
+        "@type": "Book",
+        "name": "RetroGameDev GBA Edition",
+        "author": { "@id": "https://retrogamedev.com/#author" },
+        "about": "Game programming for the Game Boy Advance in C",
+        "image": "https://retrogamedev.com/assets/img/cover-gba.png"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "RetroGameDev VR",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Meta Horizon OS (Quest 3, Quest 3S)",
+        "image": "https://retrogamedev.com/assets/img/cover-vr.webp",
+        "url": "https://www.meta.com/experiences/retrogamedev-vr/26755986344088810/",
+        "publisher": { "@id": "https://retrogamedev.com/#org" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "RetroGameDev VR Arcade DLC",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Meta Horizon OS (Quest 3, Quest 3S)",
+        "image": "https://retrogamedev.com/assets/img/rgdvr-arcade.webp",
+        "url": "https://www.meta.com/experiences/arcade-dlc/2674816432968450/",
+        "publisher": { "@id": "https://retrogamedev.com/#org" }
+      }
+    ]
+  }
+  </script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -158,7 +238,7 @@
           <!-- VR App -->
           <div class="panel card">
             <span class="tag">QUEST 3/3S</span>
-            <div class="cover vr"><img src="assets/img/cover-vr.webp" alt="RetroGameDev VR app"></div>
+            <div class="cover vr"><img src="assets/img/cover-vr.webp" alt="RetroGameDev VR app" loading="lazy"></div>
             <h3>RetroGameDev VR</h3>
             <p>Learn retro hardware, create games, and play ROMs, hands-on in VR on Meta Quest.</p>
             <div class="actions">
@@ -169,7 +249,7 @@
           <!-- VR Arcade DLC -->
           <div class="panel card">
             <span class="tag">QUEST 3/3S</span>
-            <div class="cover arcade"><img src="assets/img/rgdvr-arcade.webp" alt="RetroGameDev VR Arcade DLC"></div>
+            <div class="cover arcade"><img src="assets/img/rgdvr-arcade.webp" alt="RetroGameDev VR Arcade DLC" loading="lazy"></div>
             <h3>RetroGameDev VR Arcade DLC</h3>
             <p>A full 80s/90s arcade, filled with your own ROMs. Requires RetroGameDev VR.</p>
             <div class="actions">
